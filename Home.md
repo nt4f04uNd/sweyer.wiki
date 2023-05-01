@@ -1,3 +1,8 @@
-You can find some content logic related materials here
+### Links
 
-https://drive.google.com/drive/u/0/folders/1MX-kY1aTr_QHqGpZC81-RG7xSMu2WCIm
+1. [Queue logic]
+2. [Selection actions table]
+
+[Queue logic]: https://docs.google.com/document/d/1QtF9koBcWuRE1lIYJ45cRMogAprb7xD83ImmI0cn3lQ/edit?usp=share_link
+
+[Selection actions table]: https://docs.google.com/spreadsheets/d/1LYJ5Abb1zWhYMAUs0zRjx-aiMwJn-3XLS2NjoqV5le8/edit?usp=share_link
